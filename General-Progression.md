@@ -24,5 +24,7 @@ Titanium is the next tier in the progression. It will allow you to craft Amethon
 ### Step 6: Assemble the Spaceship & Extract Lacrymae
 The Spaceship will unlock all the other planets(technically, you won't be able to survive on some just yet). It is crafted in the Assembler so you'll need to fabricate that massive crafting station first. The Spaceship requires Lacrymae as a fuel source. Lacrymae can be extracted from crying obsidian using the Lacrymae Extractor, so make sure to craft that as well.
 
-### Step 7: Obtain the Cooling Module
-The Cooling Module is an upgrade module for your Space Equipment that is required to survive on Venus. It can either be crafted requiring Cryonite Crystals or it can be looted from structures. Both options are found on Mars, so it is recommended you go there next. 
+### Step 7: Obtain the Cooling Module & Warming Module
+The Cooling Module is an upgrade module for your Space Equipment that is required to survive on Venus. It can either be crafted requiring Cryonite Crystals or it can be looted from structures, both options are found on Mars. The Warming Module allows you to survive in the coldest of places, namely Jupiter, Europa and the Asteroids. It can be crafted using Vulcanium Shards or looted from a structure, both are found on Venus. 
+
+With these modules applied to your Space Equipment you're well equipped to explore the entire solar system to your desires!
