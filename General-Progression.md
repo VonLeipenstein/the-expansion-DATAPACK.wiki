@@ -1,4 +1,3 @@
-# General Progression
 ### Step 1: Obtain the Guide To Spacetravel
 The Guide To Spacetravel contains the recipes of almost all the items in the datapack as well as some information about the planets you'll be visiting. To obtain it, you'll have to conduct the Moon Study. This is done by looking at The Moon with a Spyglass, while holding a Book and Quill in your offhand. 
 
