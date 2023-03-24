@@ -18,5 +18,5 @@ The Moon is your next objective, you'll need a Rocket to get there. There are th
 - Gather 16 blaze powder for fuel
 - Wear your Space Equipment
 
-### Step 5: Get Titanium and Craft The Spaceship
-Titanium is the next tier in the progression. It will allow you to craft Amethonium in the Arc Furnace. Titanium is found in ve
+### Step 5: Get Titanium
+Titanium is the next tier in the progression. It will allow you to craft Amethonium in the Arc Furnace. Titanium is found deep below the surface of The Moon. It can be combined with Amethyst in the Arc Furnace to create Amethonium
