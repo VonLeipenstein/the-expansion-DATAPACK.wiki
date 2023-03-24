@@ -12,7 +12,11 @@ The Fabricator is the main crafting station of The Expansion. Throw these items 
 - 15 steel ingots
 - 5 copper ingots
 
-### Step 4: Fabricate The Rocket
-The Rocket
+### Step 4: Reach The Moon
+The Moon is your next objective, you'll need a Rocket to get there. There are three rocket parts which you need to place on top of each other to craft the rocket. All recipes are in the guidebook. You need to meet three requirements before you can successfully launch the Rocket:
+- Construct a 3x3 obsidian launchpad
+- Gather 16 blaze powder for fuel
+- Wear your Space Equipment
 
-### Step 5: 
+### Step 5: Get Titanium and Craft The Spaceship
+Titanium is the next tier in the progression. It will allow you to craft Amethonium in the Arc Furnace. Titanium is found in ve
