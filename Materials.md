@@ -1,5 +1,3 @@
-# Materials
-
 ## Steel
 Steel is crafted in The Arc Furnace by combining Raw Iron and Coal. It is required for many pre-Moon Expansion items.
 
