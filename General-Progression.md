@@ -21,5 +21,8 @@ The Moon is your next objective, you'll need a Rocket to get there. There are th
 ### Step 5: Get Titanium & Amethonium
 Titanium is the next tier in the progression. It will allow you to craft Amethonium in the Arc Furnace. Titanium is found deep below the surface of The Moon. It's only purpose is to be combined with Amethyst shards in the Arc Frunace to create Amethonium. Make sure you get plenty, because you'll need it for crafting the Spaceship and the Assembler.
 
-### Step 5: Assemble the Spaceship
-The Spaceship will unlock all the other planets(technically, you won't be able to survive on some just yet). It is crafted in the Assembler so you'll need to fabricate that massive crafting station first. 
+### Step 6: Assemble the Spaceship & Extract Lacrymae
+The Spaceship will unlock all the other planets(technically, you won't be able to survive on some just yet). It is crafted in the Assembler so you'll need to fabricate that massive crafting station first. The Spaceship requires Lacrymae as a fuel source. Lacrymae can be extracted from crying obsidian using the Lacrymae Extractor, so make sure to craft that as well.
+
+### Step 7: Obtain the Cooling Module
+The Cooling Module is an upgrade module for your Space Equipment that is required to survive on Venus. It can either be crafted requiring Cryonite Crystals or it can be looted from structures. Both options are found on Mars, so it is recommended you go there next. 
