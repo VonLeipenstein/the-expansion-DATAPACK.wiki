@@ -24,33 +24,35 @@
 * Spaceship
 ***
 
-### Machines
-* Arc Furnace
-* Fabricator
-* Compressor
-* Tesla Turret
-* Lacrymae Extractor
-* Oxygenator
-* Planetarium
-* Equipment Enhancer
-* Spaceship Upgrader
-* Terraformer
+### Blocks
+* Machines
+  * Arc Furnace
+  * Fabricator
+  * Compressor
+  * Tesla Turret
+  * Lacrymae Extractor
+  * Oxygenator
+  * Planetarium
+  * Equipment Enhancer
+  * Spaceship Upgrader
+  * Terraformer
+* Ores
+  * Titanium
+  * Cryonite Crystal
+  * Vulcanium Shard
 ***
 
-### Tools
-* Wrench
-* Fleet Finder
-* Scanner Drone
-* Cryoblaster
-* Pocket Space Transporter
-***
-
-### Weapons
-* Railgun
-***
-
-### Armor
-* Space Equipment
-* Magnetic Boots
-* Rocket Boots
+### Equipment
+* Armor
+  * Space Equipment
+  * Magnetic Boots
+  * Rocket Boots
+* Weapons
+  * Railgun
+* Tools
+  * Wrench
+  * Fleet Finder
+  * Scanner Drone
+  * Cryoblaster
+  * Pocket Space Transporter
 ***
