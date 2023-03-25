@@ -1,4 +1,4 @@
-### Overview
+### General
 * Home
 * How to install
 * Links
