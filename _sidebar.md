@@ -2,6 +2,7 @@
 * Home
 * How to install
 * Links
+***
 
 ### Destinations
 * [The Moon](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/The-Moon)
@@ -13,46 +14,45 @@
 ***
 
 ### Gameplay Mechanics
-* Oxygen
-* Temperature
-* Gravity
+* [Oxygen]
+* [Temperature]
+* [Gravity]
 ***
 
 ### Vehicles
-* Rocket
-* Moon Buggy
-* Spaceship
+* [Rocket]
+* [Moon Buggy]
+* [Spaceship]
 ***
 
 ### Blocks
 * Machines
-  * Arc Furnace
-  * Fabricator
-  * Compressor
-  * Tesla Turret
-  * Lacrymae Extractor
-  * Oxygenator
-  * Planetarium
-  * Equipment Enhancer
-  * Spaceship Upgrader
-  * Terraformer
+  * [Arc Furnace]
+  * [Fabricator]
+  * [Compressor]
+  * [Tesla Turret]
+  * [Lacrymae Extractor]
+  * [Oxygenator]
+  * [Planetarium]
+  * [Equipment Enhancer]
+  * [Spaceship Upgrader]
+  * [Terraformer]
 * Ores
-  * Titanium
-  * Cryonite Crystal
-  * Vulcanium Shard
+  * [Titanium]
+  * [Cryonite Crystal]
+  * [Vulcanium Shard]
 ***
 
 ### Equipment
 * Armor
-  * Space Equipment
-  * Magnetic Boots
-  * Rocket Boots
+  * [Space Equipment]
+  * [Magnetic Boots]
+  * [Rocket Boots]
 * Weapons
-  * Railgun
+  * [Railgun]
 * Tools
-  * Wrench
-  * Fleet Finder
-  * Scanner Drone
-  * Cryoblaster
-  * Pocket Space Transporter
-***
+  * [Wrench]
+  * [Fleet Finder]
+  * [Scanner Drone]
+  * [Cryoblaster]
+  * [Pocket Space Transporter]
