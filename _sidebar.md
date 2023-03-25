@@ -1,4 +1,4 @@
-**Destinations**
+### Destinations
 * The Moon
 * Mars
 * Venus
@@ -7,19 +7,19 @@
 * Asteroids
 ***
 
-**Gameplay Mechanics**
+### Gameplay Mechanics
 * Oxygen
 * Temperature
 * Gravity
 ***
 
-**Vehicles**
+### Vehicles
 * Rocket
 * Moon Buggy
 * Spaceship
 ***
 
-**Machines**
+### Machines
 * Arc Furnace
 * Fabricator
 * Compressor
@@ -32,7 +32,7 @@
 * Terraformer
 ***
 
-**Tools**
+### Tools
 * Wrench
 * Fleet Finder
 * Scanner Drone
@@ -40,11 +40,11 @@
 * Pocket Space Transporter
 ***
 
-**Weapons**
+### Weapons
 * Railgun
 ***
 
-**Armor**
+### Armor
 * Space Equipment
 * Magnetic Boots
 * Rocket Boots
