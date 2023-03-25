@@ -4,12 +4,12 @@
 * Links
 
 ### Destinations
-* The Moon
-* Mars
-* Venus
-* Jupiter
-* Europa
-* Asteroids
+* [The Moon](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/The-Moon)
+* [Mars](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Mars)
+* [Venus](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Venus)
+* [Jupiter](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Jupiter)
+* [Europa](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Europa)
+* [Asteroids](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Asteroids)
 ***
 
 ### Gameplay Mechanics
