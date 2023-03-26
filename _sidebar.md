@@ -33,7 +33,7 @@
 ***
 
 ### Mobs
-* [Emergency Drone](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Evil-Drone)
+* [Emergency Drone](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Emergency-Drone)
 ***
 
 ### Vehicles
