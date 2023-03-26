@@ -39,6 +39,7 @@
 * [Tesla Turret](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Tesla-Turret)
 * [Lacrymae Extractor](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Lacrymae-Extractor)
 * [Oxygenator](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Oxygenator)
+* [Assembler](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Assembler)
 * [Planetarium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Planetarium)
 * [Enhancer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Enhancer)
 * [Spaceship Upgrader](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Spaceship-Upgrader)
