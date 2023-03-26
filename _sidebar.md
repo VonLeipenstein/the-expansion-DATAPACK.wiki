@@ -32,22 +32,23 @@
 * [Spaceship](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Spaceship)
 ***
 
-### Blocks
-* Machines
-  * [Arc Furnace](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Arc-Furnace)
-  * [Fabricator](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Fabricator)
-  * [Compressor](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Compressor)
-  * [Tesla Turret](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Tesla-Turret)
-  * [Lacrymae Extractor](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Lacrymae-Extractor)
-  * [Oxygenator](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Oxygenator)
-  * [Planetarium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Planetarium)
-  * [Enhancer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Enhancer)
-  * [Spaceship Upgrader](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Spaceship-Upgrader)
-  * [Terraformer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Terraformer)
-* Ores
-  * [Titanium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Titanium)
-  * [Cryonite Crystal](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Cryonite-Crystal)
-  * [Vulcanium Shard](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Vulcanium-Shard)
+### Machines
+* [Arc Furnace](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Arc-Furnace)
+* [Fabricator](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Fabricator)
+* [Compressor](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Compressor)
+* [Tesla Turret](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Tesla-Turret)
+* [Lacrymae Extractor](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Lacrymae-Extractor)
+* [Oxygenator](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Oxygenator)
+* [Planetarium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Planetarium)
+* [Enhancer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Enhancer)
+* [Spaceship Upgrader](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Spaceship-Upgrader)
+* [Terraformer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Terraformer)
+***
+
+### Ores
+* [Titanium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Titanium)
+* [Cryonite Crystal](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Cryonite-Crystal)
+* [Vulcanium Shard](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Vulcanium-Shard)
 ***
 
 ### Equipment
