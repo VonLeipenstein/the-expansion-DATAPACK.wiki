@@ -20,11 +20,20 @@
 * [Asteroids](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Asteroids)
 ***
 
+### Ores
+* [Titanium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Titanium)
+* [Cryonite Crystal](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Cryonite-Crystal)
+* [Vulcanium Shard](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Vulcanium-Shard)
+***
+
 ### Gameplay Mechanics
 * [Oxygen](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Oxygen)
 * [Temperature](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Temperature)
 * [Gravity](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Gravity)
 ***
+
+### Mobs
+* [Emergency Drone](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Evil-Drone)
 
 ### Vehicles
 * [Rocket](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Rocket)
@@ -46,12 +55,6 @@
 * [Terraformer](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Terraformer)
 ***
 
-### Ores
-* [Titanium](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Titanium)
-* [Cryonite Crystal](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Cryonite-Crystal)
-* [Vulcanium Shard](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Vulcanium-Shard)
-***
-
 ### Equipment
 * Armor
   * [Space Equipment](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Space-Equipment)
@@ -65,4 +68,3 @@
   * [Scanner Drone](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Scanner-Drone)
   * [Cryoblaster](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Cryoblaster)
   * [Pocket Space Transporter](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Pocket-Space-Transporter)
-***
