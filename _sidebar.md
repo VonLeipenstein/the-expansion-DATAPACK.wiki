@@ -1,5 +1,5 @@
 ### General
-* [Home]
+* [Home](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki)
 * [How to install]
 * [Useful commands]
 * [Links]
