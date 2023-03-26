@@ -1,0 +1,1 @@
+![Tesla Turret Image](https://www.dropbox.com/s/p403fi1ybvejq13/tesla_coil.png?dl=1)
