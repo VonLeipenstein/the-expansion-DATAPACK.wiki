@@ -9,6 +9,7 @@
 * [Getting Started](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Getting-Started)
 * [How to get to The Moon](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Guide-to-The-Moon)
 * [Obtaining the Spaceship](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Obtaining-the-Spaceship)
+* [Recipes](https://github.com/VonLeipenstein/the-expansion-DATAPACK/wiki/Recipes)
 ***
 
 ### Destinations
