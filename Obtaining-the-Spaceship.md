@@ -28,5 +28,6 @@ First, you need to make the Assembler:
 ![assembler_recipe](https://user-images.githubusercontent.com/71840328/227781944-fcba00e3-69e2-4bcc-8b8f-3ddeb463f2bc.png)
 
 In this massive crafting station you can then construct the Spaceship:
+
 ![spaceship_recipe](https://github.com/VonLeipenstein/the-expansion-DATAPACK/assets/71840328/ec4bd23b-e36b-4def-91ae-2b5828b49440)
 
